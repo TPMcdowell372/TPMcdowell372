@@ -1,16 +1,18 @@
-## Hi there 👋
+# Good morning, I'm TPMcdowell372 📚
 
-<!--
-**TPMcdowell372/TPMcdowell372** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · learning Italian
 
-Here are some ideas to get you started:
+> Yo. QA engineer, JavaScript enjoyer. Into cooking and writing. Coding in Perl.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Curious about
+
+- CLI design
+- databases
+
+### Fun fact
+
+- ⚡ I think naming things is the hard part.
+
+### Toolbox
+
+- C & Linux, PHP, OCaml, Python & PyTorch, Zig
